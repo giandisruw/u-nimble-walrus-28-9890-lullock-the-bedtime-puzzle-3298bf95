@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Lullock: a slow rotating moon puzzle"></canvas>
+  <div id="begin" class="overlay">
+    <h1>Lullock</h1>
+    <p class="tagline">a bedtime puzzle that dims you to sleep</p>
+    <p class="how">
+      Drag the ring to turn it. Tap two moons to swap them.<br>
+      Settle every phase in order, from new moon to full.
+    </p>
+    <button id="beginButton" type="button">Begin</button>
+    <p class="quiet-note">No score. No timer. Nothing to lose. Just wind down.</p>
+  </div>
+  <div id="again" class="overlay hidden">
+    <h2>Sleep well.</h2>
+    <p class="tagline">The moons are settled and the night is quiet.</p>
+    <button id="againButton" type="button">Begin again</button>
+  </div>
+  <button id="soundButton" type="button" aria-label="Sound on or off">♪</button>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

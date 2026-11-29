@@ -1,0 +1,118 @@
+/* Lullock — calm page chrome around the canvas. Nothing here moves fast. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b1026;
+  overflow: hidden;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #cfc8e8;
+}
+
+#stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+
+#game:active { cursor: grabbing; }
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: rgba(11, 16, 38, 0.55);
+  padding: 24px;
+}
+
+.overlay.hidden { display: none; }
+
+.overlay h1 {
+  margin: 0 0 8px;
+  font-size: 64px;
+  font-weight: normal;
+  letter-spacing: 0.22em;
+  color: #efe9d6;
+  text-shadow: 0 0 32px rgba(232, 217, 168, 0.35);
+}
+
+.overlay h2 {
+  margin: 0 0 8px;
+  font-size: 44px;
+  font-weight: normal;
+  letter-spacing: 0.12em;
+  color: #efe9d6;
+}
+
+.tagline {
+  margin: 0 0 28px;
+  font-size: 19px;
+  font-style: italic;
+  color: #b9a8e8;
+}
+
+.how {
+  margin: 0 0 32px;
+  font-size: 18px;
+  line-height: 1.9;
+  color: #cfc8e8;
+}
+
+.quiet-note {
+  margin: 28px 0 0;
+  font-size: 14px;
+  font-style: italic;
+  color: #8f88b3;
+}
+
+.overlay button {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  letter-spacing: 0.14em;
+  color: #efe9d6;
+  background: rgba(185, 168, 232, 0.16);
+  border: 1px solid rgba(185, 168, 232, 0.55);
+  border-radius: 999px;
+  padding: 14px 44px;
+  cursor: pointer;
+}
+
+.overlay button:hover { background: rgba(185, 168, 232, 0.28); }
+
+#soundButton {
+  position: absolute;
+  right: 18px;
+  bottom: 16px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(185, 168, 232, 0.4);
+  background: rgba(11, 16, 38, 0.5);
+  color: #b9a8e8;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#soundButton.off { opacity: 0.45; }
